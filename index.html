@@ -51,7 +51,7 @@
       "jobTitle": "Software Developer",
       "description": "ASP.NET Core, Flutter ve React ile temiz, ölçeklenebilir ve kullanıcı odaklı web ve mobil uygulamalar geliştiren yazılım geliştiricisi.",
       "knowsAbout": [".NET", "C#", "SQL", "React", "Flutter", "API Design", "Backend Development", "Software Engineering"],
-      "sameAs": ["https://github.com/secoblgr", "https://www.linkedin.com/in/seckinbulgur/"],
+      "sameAs": ["https://github.com/seckinbulgur", "https://www.linkedin.com/in/seckinbulgur/"],
       "address": {"@type": "PostalAddress", "addressCountry": "TR"}
     },
     {
@@ -125,7 +125,7 @@
     <div class="menu-foot">
       <a href="mailto:bulgurseckin@gmail.com">bulgurseckin@gmail.com</a>
       <div class="social-links">
-        <a href="https://github.com/secoblgr" target="_blank" rel="noopener">GitHub ↗</a>
+        <a href="https://github.com/seckinbulgur" target="_blank" rel="noopener">GitHub ↗</a>
         <a href="https://www.linkedin.com/in/seckinbulgur/" target="_blank" rel="noopener">LinkedIn ↗</a>
       </div>
     </div>
@@ -177,51 +177,41 @@
     <div class="giant-heading" aria-hidden="true" data-i18n="projects.heading">PROJELER</div>
     <div class="projects-layout">
       <div class="project-stage" aria-hidden="true">
-        <div class="project-screen active" data-screen="0">
-          <div class="screen-top"><span>FABOR / ERP</span><i></i><i></i><i></i></div>
-          <div class="erp-visual"><div class="visual-sidebar"></div><div class="visual-dashboard"><span></span><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i></div><div class="visual-cards"><i></i><i></i><i></i></div></div></div>
+        <div class="project-screen mobile-screen erp-screen active" data-screen="0">
+          <div class="screen-top"><span>NOVA / ERP</span><i></i><i></i><i></i></div>
+          <img class="mobile-preview" src="nova-erp-preview.png" alt="" loading="lazy">
           <span class="screen-number">01</span>
         </div>
-        <div class="project-screen chat-screen" data-screen="1">
-          <div class="screen-top"><span data-i18n="project.chat.visual">GERÇEK ZAMANLI / SOHBET</span><i></i><i></i><i></i></div>
-          <div class="chat-visual"><div class="chat-contacts"><i></i><i></i><i></i><i></i></div><div class="chat-messages"><span></span><span></span><span></span><span></span><b></b></div></div>
+        <div class="project-screen mobile-screen chat-screen" data-screen="1">
+          <div class="screen-top"><span data-i18n="project.chat.visual">GERÇEK ZAMANLI / SIGNALR</span><i></i><i></i><i></i></div>
+          <img class="mobile-preview" src="nova-chat-preview.png" alt="" loading="lazy">
           <span class="screen-number">02</span>
         </div>
-        <div class="project-screen weather-screen" data-screen="2">
-          <div class="screen-top"><span data-i18n="project.weather.visual">HAVA DURUMU / REACT</span><i></i><i></i><i></i></div>
-          <div class="weather-visual"><span class="weather-temp">24°</span><div class="sun"></div><div class="weather-days"><i></i><i></i><i></i><i></i></div></div>
+        <div class="project-screen mobile-screen bycle-screen" data-screen="2">
+          <div class="screen-top"><span data-i18n="project.bycle.visual">BİSİKLET / FLUTTER</span><i></i><i></i><i></i></div>
+          <img class="mobile-preview" src="bycle-preview.jpg" alt="" loading="lazy">
           <span class="screen-number">03</span>
-        </div>
-        <div class="project-screen book-screen" data-screen="3">
-          <div class="screen-top"><span data-i18n="project.book.visual">KİTAP / ARAMA</span><i></i><i></i><i></i></div>
-          <div class="book-visual"><span></span><span></span><span></span><span></span></div>
-          <span class="screen-number">04</span>
         </div>
       </div>
       <div class="project-list">
         <article class="project-item active" data-project="0">
           <div class="project-meta"><span data-i18n="project.erp.meta">01 / MOBİL · ERP</span><span>2023 — 2026</span></div>
-          <h3 data-i18n="project.erp.title">ERP Mobil Uygulaması</h3>
-          <p data-i18n="project.erp.text">Operasyon ekibinin günlük kullandığı, kurumsal ERP sistemiyle uçtan uca entegre ve gerçek iş süreçlerinde çalışan mobil uygulama.</p>
-          <div class="project-stack"><span>Flutter</span><span>ASP.NET Core</span><span>SQL Server</span></div>
+          <h3 data-i18n="project.erp.title">Nova ERP Mobil</h3>
+          <p data-i18n="project.erp.text">Model arama, QR ile ürün erişimi, hızlı sipariş ve PDF katalog süreçlerini mobilleştiren kurumsal uygulama. Offline-first mimarisi ve artımlı senkronizasyonu sayesinde operasyon ekipleri bağlantı kesintilerinde bile çalışmaya devam eder.</p>
+          <div class="project-stack"><span>Flutter</span><span>BLoC</span><span>Isar</span><span>REST API</span></div>
         </article>
         <article class="project-item" data-project="1">
-          <div class="project-meta"><span data-i18n="project.chat.meta">02 / GERÇEK ZAMANLI</span><span>WEBSOCKET</span></div>
-          <h3 data-i18n="project.chat.title">Gerçek Zamanlı Sohbet</h3>
-          <p data-i18n="project.chat.text">Düşük gecikmeli iletişim, kalıcı mesaj depolama ve sade bir arayüz sunan anlık mesajlaşma platformu.</p>
-          <div class="project-stack"><span>SignalR</span><span>Flutter</span><span>REST API</span></div>
+          <div class="project-meta"><span data-i18n="project.chat.meta">02 / GERÇEK ZAMANLI</span><span>SIGNALR</span></div>
+          <h3 data-i18n="project.chat.title">Nova Kurumsal Sohbet</h3>
+          <p data-i18n="project.chat.text">Metin, fotoğraf, video, ses, dosya ve konum paylaşımını SignalR ile gerçek zamanlı hale getiren mesajlaşma modülü. Kişisel, grup ve talep odalarını okundu bilgisi, yazıyor göstergesi ve push bildirimleriyle tek merkezde buluşturur.</p>
+          <div class="project-stack"><span>SignalR</span><span>Flutter</span><span>FCM</span></div>
         </article>
         <article class="project-item" data-project="2">
-          <div class="project-meta"><span data-i18n="project.weather.meta">03 / WEB UYGULAMASI</span><span>REACT</span></div>
-          <h3 data-i18n="project.weather.title">Hava Durumu Uygulaması</h3>
-          <p data-i18n="project.weather.text">Konum duyarlı, üçüncü parti API entegrasyonu ve dinamik durum yönetimi içeren React uygulaması.</p>
-          <div class="project-stack"><span>React</span><span>JavaScript</span><span>REST API</span></div>
-        </article>
-        <article class="project-item" data-project="3">
-          <div class="project-meta"><span data-i18n="project.book.meta">04 / WEB UYGULAMASI</span><span>REACT</span></div>
-          <h3>Book Finder</h3>
-          <p data-i18n="project.book.text">Asenkron API çağrıları ve sezgisel arama deneyimiyle bileşen tabanlı bir React uygulaması.</p>
-          <div class="project-stack"><span>React</span><span>API</span><span data-i18n="project.book.stack">Duyarlı Arayüz</span></div>
+          <div class="project-meta"><span data-i18n="project.bycle.meta">03 / MOBİL UYGULAMA</span><span>FLUTTER</span></div>
+          <h3>Bycle</h3>
+          <p data-i18n="project.bycle.text">GPS tabanlı navigasyon, sürüş kaydı ve Bluetooth sensör desteğiyle bisiklet performansını tek ekranda buluşturan Flutter uygulaması.</p>
+          <div class="project-stack"><span>Flutter</span><span>Dart</span><span>Bluetooth LE</span></div>
+          <a class="project-link" href="https://github.com/seckinbulgur/bycle" target="_blank" rel="noopener"><span data-i18n="project.bycle.link">GITHUB'DA İNCELE</span><i>↗</i></a>
         </article>
       </div>
     </div>
@@ -295,7 +285,7 @@
       <span id="visitor-count" aria-hidden="true">—</span>
     </div>
     <span data-i18n="footer.made">DESIGNED & DEVELOPED BY SEÇKİN BULGUR · 2025</span>
-    <div class="social-links"><a href="https://github.com/secoblgr" target="_blank" rel="noopener">GITHUB ↗</a><a href="https://www.linkedin.com/in/seckinbulgur/" target="_blank" rel="noopener">LINKEDIN ↗</a></div>
+    <div class="social-links"><a href="https://github.com/seckinbulgur" target="_blank" rel="noopener">GITHUB ↗</a><a href="https://www.linkedin.com/in/seckinbulgur/" target="_blank" rel="noopener">LINKEDIN ↗</a></div>
   </div>
 </footer>
 <div class="drawer-backdrop" data-close-contact></div>
@@ -307,9 +297,8 @@
     <a class="drawer-email" href="mailto:bulgurseckin@gmail.com">bulgurseckin@gmail.com <span>↗</span></a>
     <div class="contact-links">
       <a href="tel:+905467355117"><span data-i18n="drawer.phone">TELEFON</span><strong>+90 546 735 51 17</strong><i>↗</i></a>
-      <a href="https://github.com/secoblgr" target="_blank" rel="noopener"><span>GITHUB</span><strong>@secoblgr</strong><i>↗</i></a>
+      <a href="https://github.com/seckinbulgur" target="_blank" rel="noopener"><span>GITHUB</span><strong>@seckinbulgur</strong><i>↗</i></a>
       <a href="https://www.linkedin.com/in/seckinbulgur/" target="_blank" rel="noopener"><span>LINKEDIN</span><strong>/in/seckinbulgur</strong><i>↗</i></a>
-      <a href="cv.pdf" download><span data-i18n="drawer.cv">ÖZGEÇMİŞ</span><strong data-i18n="drawer.cvAction">CV İNDİR</strong><i>↓</i></a>
     </div>
   </div>
   <div class="drawer-foot"><span class="availability dark"><i></i><span data-i18n="hero.available">YENİ FIRSATLARA AÇIK</span></span><span data-i18n="hero.cityCode">İSTANBUL / TR</span></div>

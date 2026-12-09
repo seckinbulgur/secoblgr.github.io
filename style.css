@@ -873,211 +873,49 @@ a:focus-visible {
   line-height: 1;
 }
 
-.erp-visual {
-  display: grid;
-  height: calc(100% - 45px);
-  grid-template-columns: 20% 1fr;
+.mobile-screen {
+  color: var(--white);
 }
 
-.visual-sidebar {
-  margin: 18px;
-  border-radius: 4px;
-  background: var(--black);
+.mobile-screen .screen-top {
+  border-color: rgba(255, 255, 255, .15);
 }
 
-.visual-dashboard {
-  padding: 8% 7% 0 2%;
+.mobile-screen .screen-number {
+  z-index: 0;
+  color: rgba(255, 255, 255, .06);
 }
 
-.visual-dashboard > span {
-  display: block;
-  width: 45%;
-  height: 22px;
-  background: var(--black);
-}
-
-.chart-bars {
-  display: flex;
-  height: 45%;
-  align-items: flex-end;
-  gap: 7%;
-  margin-top: 10%;
-  padding: 0 8%;
-  border-bottom: 1px solid #999;
-}
-
-.chart-bars i {
-  width: 13%;
-  height: 60%;
-  background: var(--lime);
-  border: 1px solid var(--black);
-}
-
-.chart-bars i:nth-child(2) { height: 85%; }
-.chart-bars i:nth-child(3) { height: 42%; }
-.chart-bars i:nth-child(4) { height: 72%; }
-.chart-bars i:nth-child(5) { height: 95%; }
-
-.visual-cards {
-  display: flex;
-  gap: 10px;
-  margin-top: 8%;
-}
-
-.visual-cards i {
-  width: 33%;
-  height: 50px;
-  border: 1px solid #aaa;
-  background: #eee;
+.erp-screen {
+  background: radial-gradient(circle at 50% 45%, #1b2a5b 0, #0a122e 52%, #050919 100%);
 }
 
 .chat-screen {
-  background: #c6c8ff;
+  background: radial-gradient(circle at 50% 45%, #24345f 0, #0c1634 52%, #060a1c 100%);
 }
 
-.chat-visual {
-  display: grid;
-  height: calc(100% - 45px);
-  grid-template-columns: 32% 1fr;
-  padding: 5%;
-  gap: 4%;
+.bycle-screen {
+  background: radial-gradient(circle at 50% 45%, #28211c 0, #0b0d0f 52%, #050607 100%);
 }
 
-.chat-contacts,
-.chat-messages {
-  border-radius: 8px;
-  background: rgba(247, 247, 242, .85);
+.erp-screen .screen-top i,
+.chat-screen .screen-top i {
+  background: #f6c84c;
 }
 
-.chat-contacts {
-  display: flex;
-  flex-direction: column;
-  gap: 14px;
-  padding: 20px 14px;
+.bycle-screen .screen-top i {
+  background: #ff6b1a;
 }
 
-.chat-contacts i {
-  height: 35px;
-  border-bottom: 1px solid #bbb;
-}
-
-.chat-messages {
-  position: relative;
-  padding: 30px 20px;
-}
-
-.chat-messages span {
-  display: block;
-  width: 58%;
-  height: 42px;
-  margin-bottom: 16px;
-  border-radius: 10px 10px 10px 0;
-  background: #deded8;
-}
-
-.chat-messages span:nth-child(even) {
-  margin-left: auto;
-  border-radius: 10px 10px 0 10px;
-  background: var(--lime);
-}
-
-.chat-messages b {
-  position: absolute;
-  right: 20px;
-  bottom: 20px;
-  left: 20px;
-  height: 36px;
-  border: 1px solid #aaa;
-  border-radius: 20px;
-}
-
-.weather-screen {
-  background: #ff9d69;
-}
-
-.weather-visual {
-  position: relative;
-  height: calc(100% - 45px);
-  padding: 8%;
-  overflow: hidden;
-}
-
-.weather-temp {
+.mobile-preview {
   position: relative;
   z-index: 1;
-  font-family: var(--font-condensed);
-  font-size: clamp(130px, 17vw, 280px);
-  font-weight: 500;
-  line-height: 1;
-  letter-spacing: -.08em;
-}
-
-.sun {
-  position: absolute;
-  top: 10%;
-  right: 8%;
-  width: 38%;
-  aspect-ratio: 1;
-  border-radius: 50%;
-  background: var(--lime);
-  box-shadow: 0 0 0 22px rgba(211, 255, 2, .2), 0 0 0 44px rgba(211, 255, 2, .1);
-}
-
-.weather-days {
-  position: absolute;
-  right: 8%;
-  bottom: 8%;
-  left: 8%;
-  display: flex;
-  gap: 12px;
-}
-
-.weather-days i {
-  width: 25%;
-  height: 70px;
-  border: 1px solid rgba(17, 17, 17, .3);
-  border-radius: 5px;
-}
-
-.book-screen {
-  background: #c6f0ed;
-}
-
-.book-visual {
-  display: flex;
+  display: block;
+  width: 100%;
   height: calc(100% - 45px);
-  align-items: center;
-  justify-content: center;
-  gap: 3%;
-  padding: 8%;
-}
-
-.book-visual span {
-  width: 21%;
-  height: 58%;
-  border: 2px solid var(--black);
-  border-radius: 3px 8px 8px 3px;
-  background: var(--lime);
-  box-shadow: 8px 8px 0 var(--black);
-  transform: rotate(-6deg);
-}
-
-.book-visual span:nth-child(2) {
-  height: 67%;
-  background: #ff8e77;
-  transform: rotate(3deg);
-}
-
-.book-visual span:nth-child(3) {
-  height: 53%;
-  background: #eee;
-  transform: rotate(-2deg);
-}
-
-.book-visual span:nth-child(4) {
-  height: 62%;
-  background: #c6c8ff;
-  transform: rotate(7deg);
+  padding: 18px;
+  object-fit: contain;
+  filter: drop-shadow(0 16px 24px rgba(0, 0, 0, .45));
 }
 
 .project-list {
@@ -1149,6 +987,29 @@ a:focus-visible {
   font-family: var(--font-display);
   font-size: 8px;
   letter-spacing: .05em;
+}
+
+.project-link {
+  display: inline-flex;
+  width: fit-content;
+  align-items: center;
+  gap: 12px;
+  margin-top: 24px;
+  color: var(--lime);
+  font-family: var(--font-display);
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: .08em;
+}
+
+.project-link i {
+  font-size: 18px;
+  font-style: normal;
+  transition: transform .25s;
+}
+
+.project-link:hover i {
+  transform: translate(4px, -4px);
 }
 
 .skills {
