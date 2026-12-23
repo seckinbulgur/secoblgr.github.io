@@ -68,7 +68,7 @@
       <div class="quote-review"><p></p>${t('WhatsApp açıldığında mesajı düzenleyip gönderebilirsiniz.','You can edit and send this message in WhatsApp.')}</div>
       <div class="quote-row"><button type="button" class="back">← ${t('Geri','Back')}</button>
       <button class="btn next">${t('Devam','Next')} →</button>
-      <a class="btn send" target="_blank" rel="noopener noreferrer">${t('WhatsApp’ta aç','Open WhatsApp')} ↗</a></div>
+      <a class="btn send" href="${quick.href}" target="_blank" rel="noopener noreferrer">${t('WhatsApp’ta aç','Open WhatsApp')} ↗</a></div>
     </form>`;
   const q = selector => dialog.querySelector(selector);
   const form = q('form');
