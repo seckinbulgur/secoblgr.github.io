@@ -1,22 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
-        xmlns:xhtml="http://www.w3.org/1999/xhtml">
-  <url>
-    <loc>https://seckinbulgur.com/</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://seckinbulgur.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seckinbulgur.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://seckinbulgur.com/"/>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>1.0</priority>
-  </url>
-  <url>
-    <loc>https://seckinbulgur.com/?lang=en</loc>
-    <xhtml:link rel="alternate" hreflang="tr" href="https://seckinbulgur.com/"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://seckinbulgur.com/?lang=en"/>
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://seckinbulgur.com/"/>
-    <lastmod>2026-11-10</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.9</priority>
-  </url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://seckinbulgur.com/</loc></url>
+  <url><loc>https://seckinbulgur.com/en/</loc></url>
+  <url><loc>https://seckinbulgur.com/web-gelistirme/</loc></url>
+  <url><loc>https://seckinbulgur.com/erp-gelistirme/</loc></url>
+  <url><loc>https://seckinbulgur.com/mobil-uygulama-gelistirme/</loc></url>
+  <url><loc>https://seckinbulgur.com/ozel-yazilim-gelistirme/</loc></url>
+  <url><loc>https://seckinbulgur.com/api-entegrasyon/</loc></url>
+  <url><loc>https://seckinbulgur.com/is-sureci-otomasyonu/</loc></url>
+  <url><loc>https://seckinbulgur.com/projeler/</loc></url>
+  <url><loc>https://seckinbulgur.com/projects/</loc></url>
+  <url><loc>https://seckinbulgur.com/web-sitesi-teklifi/</loc></url>
+  <url><loc>https://seckinbulgur.com/hazir-erp-ozel-erp/</loc></url>
+  <url><loc>https://seckinbulgur.com/excelden-ozel-yazilima-gecis/</loc></url>
 </urlset>
